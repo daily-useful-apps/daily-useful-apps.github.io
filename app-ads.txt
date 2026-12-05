@@ -36,7 +36,7 @@ zetaglobal.net, 525, RESELLER
 smartclip.net, 14679, RESELLER
 smartclip.net, 15458, RESELLER
 appads.in, 106246, RESELLER
-bigo.sg, adidz3dyfp, RESELLER
+.sg, adidz3dyfp, RESELLER
 bluexad.ai, 1996418805747683328, RESELLER
 ignitemediatech.com, pub_11115, RESELLER
 playwire.com, 1018531, RESELLER
@@ -298,9 +298,9 @@ myfeature.tv, N1fNlXquFCVDX3gt6MJN, RESELLER
 verve.com, 5897, RESELLER, 0c8f5958fc2d6270
 triplelift.com, 11474, reseller, 6c33edb13117fd86
 admixer.net, 6453e352-f022-471f-ae8e-e1ff54183704, reseller
-bigo.sg, g93ofwdl64, reseller
+.sg, g93ofwdl64, reseller
 toponad.com, 166e12f3c48018, reseller, 1d49fe424a1a456d
-bigo.sg, q9hk29ki8d, reseller
+.sg, q9hk29ki8d, reseller
 appnexus.com, 13227, reseller
 bidmachine.io, 1586, reseller
 openx.com, 564972066, reseller, 6a698e2ec38604c6
@@ -463,7 +463,7 @@ bidmachine.io,192,RESELLER
 bidmachine.io,258,RESELLER
 bidmachine.io,98,RESELLER
 bidnex.com,8,RESELLER
-bigo.sg,8m4jk4b9d6,RESELLER
+.sg,8m4jk4b9d6,RESELLER
 blueseasx.com,203592,RESELLER,7998eac5087f6110
 bluexad.ai,1945022290496327680,RESELLER
 bluexad.ai,1946100279346728960,RESELLER
@@ -846,8 +846,8 @@ bidmachine.io,1269,RESELLER
 bidmachine.io,1424,RESELLER
 bidmachine.io,1490,RESELLER
 bidnex.com,206,RESELLER
-bigo.sg,q9hk29ki8d,RESELLER
-bigo.sg,swk4ojxh3p,RESELLER
+.sg,q9hk29ki8d,RESELLER
+.sg,swk4ojxh3p,RESELLER
 blis.com,74,RESELLER,61453ae19a4b73f4
 blueseasx.com,203723,RESELLER,7998eac5087f6110
 blueseasx.com,7138120,RESELLER,7998eac5087f6110
@@ -1836,7 +1836,7 @@ sharethrough.com, XeKuhSkz, RESELLER, d53b998a7bd4ecd2
 pubmatic.com, 164018, RESELLER, 5d62403b186f2ace
 appnexus.com, 1019, RESELLER, f5ab79cb980f11d1
 improvedigital.com, 1699, RESELLER
-bigo.sg, 130, RESELLER
+.sg, 130, RESELLER
 orangeclickmedia.com, hgu2t0onqs874x95, RESELLER
 conversantmedia.com, 100396, RESELLER, 03113cd04947736d
 acd.op.hicloud.com, PUB_HW_1003, RESELLER
@@ -2000,6 +2000,65 @@ pubmatic.com, 161816, RESELLER, 5d62403b186f2ace
 pubmatic.com, 159277, RESELLER
 
 bigo.sg,7xa7hwze3o,DIRECT
+freewheel.tv, 548888-r-524565, RESELLER, 74e8e47458f74754
+freewheel.tv, 548888-r-523319, RESELLER, 74e8e47458f74754
+freewheel.tv, sg1332502, RESELLER, 74e8e47458f74754
+indexexchange.com, 220189, RESELLER, 50b1c356f2c5c8fc
+video.unrulymedia.com, 839999282, RESELLER, 98c21ef9a666c68b
+monetrix.ai, 10688, RESELLER
+onetag.com, 970b4089dd78c5f, RESELLER
+bluexad.ai, 1993610319863222272, RESELLER
+serpensx.com, SRP25C70034, RESELLER
+rubiconproject.com, 26584, RESELLER, 0bfd66d529a55807
+metup.it, AJxF6R108a9M6CaTvK, RESELLER
+pubmatic.com, 168506, RESELLER, 5d62403b186f2ace
+sharethrough.com, 1247, RESELLER, d53b998a7bd4ecd2
+adwmg.com, 101258, RESELLER, c9688a22012618e7
+media.net, 8CA5W5AK6, Reseller
+onlinemediasolutions.com,20522,RESELLER,b3868b187e4b6402
+pubnative.net,1006936,RESELLER,d641df8625486a7b
+smaato.com,1100060431,RESELLER,07bcf65f187117b4
+adview.com,10495868,RESELLER,1b2cc038a11ea319
+trustedstack.com,TSOZ5BM3O,RESELLER
+programmaticx.ai, 6000123, RESELLER, b42d42eb28400efa
+pubnative.net, 1018312, RESELLER, d641df8625486a7b
+smartadserver.com,3797,RESELLER
+conversantmedia.com,100081,RESELLER,03113cd04947736d
+sharethrough.com,3797,RESELLER,d53b998a7bd4ecd2
+spinx.biz, 1373698940, RESELLER
+openx.com,540326226,RESELLER,6a698e2ec38604c6
+brightcom.com,20522,RESELLER
+insticator.com,1ce4cf56-64ad-49f5-a5df-160922a988db,RESELLER,b3511ffcafb23a32
+outbrain.com, 00c3f2f972dd2225bfaa95a9838a0aed64, RESELLER
+e-planning.net,6180126a4324a5d2,RESELLER,c1ba615865ed87b2
+oko.uk,1ce4cf56-64ad-49f5-a5df-160922a988db,RESELLER,b3511ffcafb23a32
+vdo.ai, 5995, RESELLER
+152media.info,152M1093, RESELLER
+app-stock.com, 731135, RESELLER
+beapup.com, 583299, RESELLER
+clistltd.com, 431132, RESELLER
+openx.com, 540543195, RESELLER, 6a698e2ec38604c6
+smartadserver.com, 6058, RESELLER, 060d053dcf45cbf3
+triplelift.com, 14867, RESELLER, 6c33edb13117fd86
+triplelift.com, 14923, RESELLER , 6c33edb13117fd86
+triplelift.com, 14919, RESELLER, 6c33edb13117fd86
+rubiconproject.com, 27945, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 28945, RESELLER, 0bfd66d529a55807
+toponad.com, 16aec6880be2e7, RESELLER
+pubnative.net, 1018435, RESELLER, d641df8625486a7b
+appnexus.com, 18183, RESELLER, f5ab79cb980f11d1
+smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
+adingo.jp, 34964, RESELLER
+pubnative.net, 1018439, RESELLER, d641df8625486a7b
+smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
+qntv.io, 72910907, RESELLER
+pubx.ai, 135799867273079, RESELLER
+datacygnal.io, 15361540, RESELLER
+shinka.io, 1000065, RESELLER
+thegermanemedia.com, 1057, RESELLER
+triplelift.com, 14928, RESELLER, 6c33edb13117fd86
+triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
+sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
 iion.io, 10353, RESELLER
 triplelift.com, 14551, RESELLER, 6c33edb13117fd86
 smartadserver.com, 4618, RESELLER, 060d053dcf45cbf3
